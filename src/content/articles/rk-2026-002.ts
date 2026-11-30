@@ -1,185 +1,128 @@
 import { Article } from "../../lib/types";
 
-import figure1Img from "./article_images/rk-2026-002_fig01_data_to_model.svg";
-import figure2Img from "./article_images/rk-2026-002_fig02_rules_vs_learning.svg";
-import figure3Img from "./article_images/rk-2026-002_fig03_features_labels.svg";
-import figure4Img from "./article_images/rk-2026-002_fig04_three_tasks.svg";
-import figure5Img from "./article_images/rk-2026-002_fig05_split_evaluation.svg";
+import aiMapImg from "./article_images/rk-2026-002_fig01_ai_map.svg";
+import foodTasksImg from "./article_images/rk-2026-002_fig02_food_tasks.svg";
 
 const article: Article = {
   id: "RK-2026-002",
-  title: "From Health Data to Machine Learning: How Computers Learn from Examples",
-  date: "2026-11-26",
-  tags: ["#MachineLearning", "#HealthData", "#FoodScience", "#ModelValidation"],
+  title: "What Is Artificial Intelligence? A Food Science Introduction",
+  date: "2026-11-30",
+  tags: ["#ArtificialIntelligence", "#MachineLearning", "#FoodScience", "#AIForNutrition"],
   type: "report",
   template: "standard",
-  readTime: "23 min",
+  readTime: "15 min",
   author: {
     name: "RK Patel",
     role: "Microbiologist",
     avatar: "https://github.com/RKPatel-1996.png",
     affiliation: "Gujarat University",
   },
-  excerpt: `A direct continuation of the introductory health-data lesson. Students learn how an observed dataset becomes a machine-learning task: defining a prediction question, selecting features and labels, fitting a model, and evaluating it on unseen records. Examples connect the previous NHANES lesson to the documented UCI Dry Bean dataset and explain classification, regression, clustering, overfitting, and scientific limitations without claiming unperformed analyses.`,
+  excerpt: `A clear introduction to artificial intelligence: what AI systems do, which kinds people use, where they help, and why data quality, subject expertise and independent checking matter in food science and health.`,
   content: `
 <article>
-  <p>In our first lesson, we asked why people with similar reported dietary intakes might have different health measurements. We examined observations from the National Health and Nutrition Examination Survey (NHANES), including age, body mass index (BMI), reported dietary energy and fasting glucose. We learned to ask whether measurements are available, why observations can be missing, and what a graph can legitimately tell us. <strong>None of those descriptive figures required machine learning.</strong></p>
-  <p>Now we take the next step: <strong>How can a computer learn a relationship from a set of examples and use it to make a prediction about a new observation?</strong> This question connects the data reasoning of the previous article with the artificial intelligence (AI) and machine-learning concepts introduced in the lecture's slides S03A–S04 and S06–S13.</p>
-  <p>The lesson is conceptual. You will not need to write code, calculate model coefficients or memorize performance scores. The NHANES discussion provides continuity with the previous lesson; the Dry Bean dataset gives us a documented food-science example of features and known categories. No new NHANES or Dry Bean model is trained in this article.</p>
+  <p>Artificial intelligence (AI) is already present in search tools, phone cameras, translation, recommendation systems and chat assistants. These tools can do useful work, but the word <em>AI</em> does not tell us what a tool knows or whether it is suitable for a food or health question. The first step is to ask: <strong>What information goes in, what does the system produce, and how was that result checked?</strong></p>
 
-  <h2>1. From a data table to a question a computer can learn</h2>
-  <p>A dataset is a collection of recorded observations. In a familiar health table, a row might represent one participant and columns might describe age, a dietary measurement or a clinical observation. Such a table can support descriptive questions: <em>How many records contain a measurement?</em> <em>How is reported energy intake distributed?</em> <em>What proportion of observations belongs to a selected group?</em></p>
-  <p>A machine-learning project begins only after we define a different, learnable task. For example, <em>could selected recorded measurements help estimate a particular measured outcome in other appropriately comparable records?</em> We must decide what the inputs are, what outcome we want to estimate, and how we would know whether the estimate was useful. The outcome has to be defined before choosing an algorithm.</p>
+  <h2>1. What is AI?</h2>
+  <p><strong>AI is a broad name for machine-based systems that use inputs to produce outputs such as predictions, recommendations, decisions or new content.</strong> A person or organization gives the system a task. The system then applies rules, a learned model or both to the information it receives. The OECD uses this output-based description because AI includes many different technologies rather than one kind of computer program.<sup><a href="#ref1">1</a></sup></p>
+  <p>For example, a food-image system may receive a photograph and return the label “rice.” A chat assistant may receive a question and write a paragraph about rice. Both may use AI, but their outputs answer different questions. Neither output, by itself, measures how many grams of rice were eaten.</p>
+  <p><strong>Machine learning (ML)</strong> is a major way to build AI. Instead of writing every possible instruction by hand, developers use examples so that a model can learn patterns useful for a task. NIST defines ML as computer systems that adapt and learn from data with the aim of improving accuracy.<sup><a href="#ref2">2</a></sup> A model trained to recognize food images might learn from many pictures paired with food names. After training, it can estimate a name for a new picture.</p>
+  <p><strong>Generative AI</strong> produces new content, such as text, images or audio. A conversational assistant is an application of generative AI: it generates a response to a prompt. The World Health Organization (WHO) describes these systems as trained on data to generate content, while also stressing that fluent output can be inaccurate.<sup><a href="#ref3">3</a></sup> <strong>A natural-sounding answer is not the same as a verified fact.</strong></p>
 
-  <figure class="science-figure" data-id="FIG-1" data-clean-src="${figure1Img}">
-    <img src="${figure1Img}" alt="Conceptual progression from observed participant records through a defined scientific question and labeled training examples to evaluation on new observations." />
-    <figcaption>Figure 1: The bridge from Article 1 to Article 2. Describing available health measurements is a different task from fitting and evaluating a predictive model. This is an instructional workflow; the NHANES data were not used to fit a model here.</figcaption>
+  <figure class="science-figure" data-id="FIG-1" data-clean-src="${aiMapImg}">
+    <img src="${aiMapImg}" alt="Map of artificial intelligence showing rule-based and machine-learning approaches, with predictive and generative models under machine learning." />
+    <figcaption>Figure 1: AI is the broad field. Rules and learned models are different ways to build systems; predictive and generative models have different outputs. Diagram based on the OECD's AI-system description, NIST's ML definition and WHO's generative-AI description.<sup><a href="#ref1">1</a></sup><sup><a href="#ref2">2</a></sup><sup><a href="#ref3">3</a></sup></figcaption>
   </figure>
 
-  <h3>A careful NHANES thought experiment</h3>
-  <p>Suppose a researcher proposes using <strong>age</strong> and <strong>reported Day-1 dietary energy</strong> to estimate a participant's <strong>recorded BMI</strong>. In this hypothetical supervised-learning task, the first two measurements would be candidate inputs and the recorded BMI would be the outcome to estimate. It is <em>not</em> a prediction of future obesity or diabetes. It is also not necessarily a scientifically useful or accurate model: dietary intake for one reported day is not an individual's usual long-term intake, and many important determinants of BMI are not represented by these two variables alone.</p>
-  <p>There is a further practical obstacle. A graph displaying total observation counts does not contain the participant-level pairs needed to train this hypothetical model. Before modelling, one would need appropriately linked records, eligible participants, reliable labels, a defensible analysis design and a plan to evaluate the model. NHANES also uses complex survey sampling, which matters when interpreting or generalizing results.<sup><a href="#ref1">1</a></sup><sup><a href="#ref2">2</a></sup></p>
-  <p><strong>Lesson:</strong> A dataset gives us possible measurements. A clearly defined learning question tells us what the model is supposed to do.</p>
+  <p><strong>Big data</strong> means large, varied or rapidly collected collections of records. Such data can help train some models, but a large dataset is not itself AI. Likewise, a food-composition database or a calculator can be valuable without using ML. The important question is which method fits the job.</p>
 
-  <h2>2. What is machine learning, and how is it related to AI?</h2>
-  <p><strong>Artificial intelligence (AI)</strong> is a broad field of developing systems that perform tasks such as reasoning, recognition, planning and decision support. <strong>Machine learning (ML)</strong> is one approach within that field: computer systems adjust models using data in order to perform learned tasks or improve their predictions. <strong>Deep learning</strong> is a family of ML methods based on multilayer neural networks. A conversational chatbot is one AI application, not the definition of AI.<sup><a href="#ref3">3</a></sup><sup><a href="#ref4">4</a></sup></p>
-  <p>It is imprecise to say that uploading data automatically <em>generates AI</em>. A researcher chooses a task and learning method, supplies suitable examples, fits a model and evaluates its behavior. The fitted model can then form part of an AI application.</p>
-  <dl>
-    <dt><strong>Algorithm</strong></dt>
-    <dd>A defined computational procedure. In ML, a training algorithm adjusts a model using examples and a learning objective.</dd>
-    <dt><strong>Model</strong></dt>
-    <dd>The fitted mathematical or computational representation produced or configured through training; it can be used on new inputs.</dd>
-    <dt><strong>Training</strong></dt>
-    <dd>The process of using training examples to adjust model parameters or learned structure.</dd>
-    <dt><strong>Prediction (inference)</strong></dt>
-    <dd>Applying the trained model to an input to produce an estimated category, number or other output.</dd>
-    <dt><strong>Evaluation</strong></dt>
-    <dd>Assessing whether a model's outputs agree sufficiently with trustworthy reference information on appropriate examples.</dd>
-  </dl>
+  <h2>2. Which kinds of AI do people commonly use?</h2>
+  <p>Many people now encounter generative chat tools directly, while other AI works quietly inside apps and services. The 2026 Stanford AI Index reports rapid adoption of generative AI in consumer and organizational settings.<sup><a href="#ref4">4</a></sup> The examples below group systems by the <em>job they do</em>; one product may combine several jobs.</p>
 
-  <h3>Two paths to the same food-related task</h3>
-  <p>Consider the recorded meal: <em>“Oatmeal with a banana.”</em> Suppose the question is simply whether the <em>text mentions fruit</em>. One program could follow a human-written word-list rule. A supervised ML model could instead learn from many meal records already labeled as mentioning fruit or not mentioning fruit. Both might return the same category for this example, but their decision processes differ.</p>
-  <figure class="science-figure" data-id="FIG-2" data-clean-src="${figure2Img}">
-    <img src="${figure2Img}" alt="Comparison of a fruit-name matching rule and a learning-based classifier applied to the same hypothetical oatmeal-with-banana dietary entry." />
-    <figcaption>Figure 2: Explicit rules versus learning from labeled examples. Adapted from lecture slide S03A. Both outcomes are schematic; this diagram does not show performance from a real trained model.</figcaption>
-  </figure>
-  <p>A hand-written rule may be easy to inspect but can miss spelling variants or a phrase such as <em>“without banana.”</em> A learned model might recognize additional patterns but may also learn incorrect shortcuts from poor examples. Neither establishes what was actually eaten when the dietary record is incomplete or inaccurate. <strong>Not every useful food-analysis program uses ML, and not every ML model is better than a well-designed rule.</strong></p>
-
-  <h2>3. What are features, labels and training examples?</h2>
-  <p>In <strong>supervised learning</strong>, each training example contains input information and a known reference answer. The inputs are called <strong>features</strong>; the reference answer is called the <strong>label</strong> or <strong>target</strong>. The learning algorithm uses many examples to estimate a relationship between features and the target.</p>
-  <p>For a food-science example with well-documented measurements, we can use the <strong>UCI Dry Bean dataset</strong>. Its public documentation describes images of 13,611 individual beans belonging to seven registered varieties. Image processing produced 16 shape-related features. The dataset includes a variety class for supervised classification.<sup><a href="#ref5">5</a></sup> These quantities describe the source dataset; they are <em>not</em> measurements computed or model results produced by this article.</p>
-
-  <figure class="science-figure" data-id="FIG-3" data-clean-src="${figure3Img}">
-    <img src="${figure3Img}" alt="Schematic segmented bean with area and major axis, alongside a record that identifies Area, Perimeter and MajorAxisLength as input features and Class as a supervised-learning label." />
-    <figcaption>Figure 3: One conceptual Dry Bean record. Input features are image-derived bean measurements; the known variety is the label. Variable names correspond to the UCI dataset. The bean drawing and row layout are illustrative, with no invented numerical measurements.</figcaption>
-  </figure>
-
-  <table class="science-table" data-id="rk-2026-002-table-1">
-    <caption>Table 1: Examples of variable roles in the documented Dry Bean dataset.</caption>
-    <thead>
-      <tr><th scope="col">Variable</th><th scope="col">Meaning in this lesson</th><th scope="col">ML role</th></tr>
-    </thead>
+  <table class="science-table" data-id="rk002-table-01-common-uses">
+    <caption>Table 1: Common AI jobs and the kind of answer each gives.</caption>
+    <thead><tr><th scope="col">AI job</th><th scope="col">Everyday example</th><th scope="col">Food-science example</th><th scope="col">Typical output</th></tr></thead>
     <tbody>
-      <tr><td><code>Area</code></td><td>Image area of a segmented bean</td><td>Candidate input feature</td></tr>
-      <tr><td><code>Perimeter</code></td><td>Outline length of the segmented bean</td><td>Candidate input feature</td></tr>
-      <tr><td><code>MajorAxisLength</code></td><td>A length-related shape measurement</td><td>Candidate input feature</td></tr>
-      <tr><td><code>Class</code></td><td>Recorded registered bean variety</td><td>Reference label for classification</td></tr>
+      <tr><td><strong>Recognize or classify</strong></td><td>Sorting photographs by subject</td><td>Suggesting a food name from a meal image</td><td>A label, often with uncertainty</td></tr>
+      <tr><td><strong>Predict a number</strong></td><td>Forecasting demand</td><td>Estimating a measured food property from relevant inputs</td><td>A numerical estimate</td></tr>
+      <tr><td><strong>Recommend or rank</strong></td><td>Ordering search results or suggested videos</td><td>Ranking recipes that match stated preferences</td><td>A list of options</td></tr>
+      <tr><td><strong>Generate content</strong></td><td>Drafting text or answering a question in a chat assistant</td><td>Explaining a nutrition concept or drafting a recipe description</td><td>New text, images or other content</td></tr>
+      <tr><td><strong>Recognize speech</strong></td><td>Turning spoken words into text</td><td>Transcribing a spoken meal record</td><td>A transcript that may need correction</td></tr>
     </tbody>
   </table>
+  <p>These categories overlap. A single dietary app might recognize a food in an image, estimate an amount and then offer a suggestion. Each step needs its own input and its own way of checking errors. A chatbot that explains a recipe is not automatically an accurate food-image classifier or nutrient-analysis tool.<sup><a href="#ref1">1</a></sup><sup><a href="#ref7">7</a></sup></p>
 
-  <h3>How would the model learn?</h3>
-  <ol>
-    <li><strong>Read the training examples:</strong> each bean has measured features and a recorded variety.</li>
-    <li><strong>Fit a classifier:</strong> the learning algorithm adjusts a model to associate patterns in those measurements with the known varieties.</li>
-    <li><strong>Give it a new bean:</strong> supply the same kinds of measurements without showing the variety label.</li>
-    <li><strong>Obtain a prediction:</strong> the model assigns an estimated variety; the estimate may be wrong.</li>
-    <li><strong>Check the estimate:</strong> compare predictions against reference labels on appropriately held-out beans.</li>
-  </ol>
-  <p>Training need not involve photographs being shown directly to the model. In the lecture's Dry Bean example, image processing has already transformed photographs into numerical shape descriptors. The classifier can learn from those numbers. The data pipeline and the learning algorithm perform different jobs.</p>
-
-  <h2>4. Three questions lead to three kinds of ML task</h2>
-  <p>The lecture uses the Dry Bean measurements to introduce <strong>classification</strong>, <strong>regression</strong> and <strong>clustering</strong>. These methods are not interchangeable: the research question determines the appropriate output.</p>
-
-  <figure class="science-figure" data-id="FIG-4" data-clean-src="${figure4Img}">
-    <img src="${figure4Img}" alt="Side-by-side conceptual comparison of classification as predicting a bean variety category, regression as estimating a continuous shape measurement, and clustering as grouping beans by similarity without variety labels." />
-    <figcaption>Figure 4: Different questions applied to the same kind of Dry Bean data. This is a schematic comparison of task types, not an output of a newly fitted classifier, regression model or clustering algorithm. Inspired by lecture slides S07–S09A.</figcaption>
-  </figure>
-
-  <table class="science-table" data-id="rk-2026-002-table-2">
-    <caption>Table 2: Choosing a learning approach from the intended scientific question.</caption>
-    <thead>
-      <tr><th scope="col">Task</th><th scope="col">Example question</th><th scope="col">Output</th><th scope="col">Learning type</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Classification</td><td>Which registered bean variety does an unfamiliar specimen resemble?</td><td>One of the defined categories</td><td>Supervised: varieties are known in training</td></tr>
-      <tr><td>Regression</td><td>Can selected measurements estimate a continuous shape property such as perimeter?</td><td>A numerical estimate with error</td><td>Supervised: the numerical target is known in training</td></tr>
-      <tr><td>Clustering</td><td>Which specimens group together based on shape similarities when variety labels are hidden?</td><td>Data-derived groups</td><td>Unsupervised: grouping does not use variety labels</td></tr>
-    </tbody>
-  </table>
-
-  <h3>Classification: answering a category question</h3>
-  <p>A classifier uses examples with known categories and learns to assign categories to new inputs. In the Dry Bean case, the categories are registered bean varieties, not grades of nutritional quality. A prediction is useful only to the extent that the classifier performs adequately on specimens it did not train on.</p>
-  <h3>Regression: estimating a numerical measurement</h3>
-  <p>Regression estimates a continuous quantity rather than a category. The presentation uses relationships between measured bean characteristics to introduce numerical fitting and error. For example, area and perimeter may be analyzed together. A fitted curve on the same observations is a <em>description of those observations</em>; it does not by itself establish performance on new specimens. The target must be defined, and predictive error must be evaluated separately.</p>
-  <h3>Clustering: finding groups without the target labels</h3>
-  <p>Clustering organizes observations by a chosen mathematical notion of similarity. If variety labels are hidden, a clustering method can group beans according to measured shapes. The resulting groups should not automatically be treated as the actual registered varieties. A cluster is a computational grouping, not a biological or commercial identity verified by the algorithm alone.</p>
-  <p><strong>Remember:</strong> Classification predicts a category; regression estimates a number; clustering looks for structure in observations without using category labels to train the grouping.</p>
-
-  <h2>5. Training, validation and testing: how do we know the model learned?</h2>
-  <p>A model may fit its training examples well while making poor predictions for new examples. A model that performs beyond its training records is said to <strong>generalize</strong>. To assess generalization, researchers separate data used for fitting from data used for model selection and final evaluation. The exact division depends on the study design and available data; no single split ratio is required for every problem.<sup><a href="#ref6">6</a></sup></p>
-
-  <figure class="science-figure" data-id="FIG-5" data-clean-src="${figure5Img}">
-    <img src="${figure5Img}" alt="One documented dataset divided into training examples for parameter fitting, validation examples for model selection, and held-out test examples for final evaluation." />
-    <figcaption>Figure 5: Conceptual roles of training, validation and held-out test data. The boxes describe distinct uses, not a prescribed split percentage or a measured model result. Adapted from the teaching progression of slides S11–S12.</figcaption>
-  </figure>
-
-  <dl>
-    <dt><strong>Training set</strong></dt>
-    <dd>Examples used to fit the model's adjustable parameters.</dd>
-    <dt><strong>Validation set</strong></dt>
-    <dd>Examples used during development to compare possible models, features or training settings without fitting on those examples.</dd>
-    <dt><strong>Held-out test set</strong></dt>
-    <dd>Examples reserved for an independent final check after model development decisions have been made.</dd>
-  </dl>
-  <p>Care is needed when splitting food or health observations. Measurements originating from the same participant, source image, specimen or related experimental unit can be correlated. A careless division may place near-duplicate information in both training and test sets. This is a form of <strong>data leakage</strong>: evaluation then becomes more optimistic than it would be on genuinely new examples. The split must match the real situation in which the model will be used.</p>
-
-  <h3>Overfitting: memorization is not reliable learning</h3>
-  <p><strong>Overfitting</strong> occurs when a model captures details or noise specific to its training data that do not generalize well. For example, a bean classifier might exploit accidental differences in image acquisition rather than robust shape information. That possibility is hypothetical, not a finding about the UCI Dry Bean dataset. Such a model could appear accurate on familiar examples while failing on beans photographed under other conditions.<sup><a href="#ref7">7</a></sup></p>
-  <p>The solution is not simply to choose the most complicated algorithm. Researchers should inspect the data, keep a fair evaluation procedure, compare against reasonable baselines, examine errors and validate the model for its intended use. A useful comparison is whether the learned method adds value beyond a straightforward rule or conventional analysis.</p>
-
-  <h2>6. What does this mean for nutrition research?</h2>
-  <p>The same reasoning can guide later applications in the Unit II syllabus, without claiming that our introductory article has built those applications.</p>
+  <h2>3. What are the advantages of AI?</h2>
+  <p>AI can be useful when the task is clear and the result can be checked. Its advantages include:</p>
   <ul>
-    <li><strong>Dietary assessment:</strong> a classifier may identify food categories in an image or a written record. Estimating portion sizes and nutrients involves additional measurements, databases and uncertainty; identifying an item alone does not establish its nutrient intake.</li>
-    <li><strong>Food quality:</strong> measurements of size, shape, color or chemical composition can be candidate features for a carefully defined quality-related prediction. Morphological bean variety recognition does not establish nutritional quality.</li>
-    <li><strong>Nutrition and health:</strong> documented dietary and clinical measurements may support a proposed predictive study. A measured association or a model output is not proof that changing diet will cause a health outcome.</li>
-    <li><strong>Personalized nutrition:</strong> individual predictions would require appropriate, representative data, external validation, assessment of fairness and careful clinical interpretation. Our introductory examples do not provide personalized advice.</li>
+    <li><strong>Handling many records:</strong> a model can screen large numbers of images, documents or measurements and flag items for review.</li>
+    <li><strong>Finding patterns:</strong> ML can compare several measured features at once when simple inspection is difficult.</li>
+    <li><strong>Helping with repeated tasks:</strong> a defined system can apply the same procedure to each new item, such as suggesting a label for every food image.</li>
+    <li><strong>Making information easier to work with:</strong> generative tools can draft, summarize, translate or explain text that a person then checks against the source.</li>
   </ul>
-  <p>These applications also raise questions about privacy, consent, differences across populations and accessibility. We will examine those issues separately after students understand how models are trained and what their predictions can—and cannot—establish.</p>
+  <p>These are opportunities, not promises of accuracy in every setting. The value depends on the quality of the data, the chosen task and testing with the people and foods for which the system is intended. NIST recommends checking an AI system against realistic conditions of use and involving appropriate human oversight.<sup><a href="#ref7">7</a></sup> Reported productivity benefits have also been strongest in tasks whose outputs are easy to monitor.<sup><a href="#ref4">4</a></sup></p>
 
-  <h2>7. Check your understanding</h2>
+  <h2>4. One meal, several different tools</h2>
+  <p>Consider a photograph of rice, dal and vegetables. A food-image model might suggest the visible food categories. The published FoodAI research system, developed with a focus on foods commonly eaten in Singapore, is an example of image-based food recognition.<sup><a href="#ref5">5</a></sup> But a food label does not reveal the recipe, the amount served or the amount actually consumed.</p>
+  <p>A nutrient-analysis program needs suitable food-composition entries and portion quantities. USDA FoodData Central, for example, provides documented food and nutrient data from several sources; the values and their origins can be inspected.<sup><a href="#ref6">6</a></sup> Looking up a nutrient value and multiplying by a measured portion can be ordinary database work and arithmetic. <strong>Useful software is not necessarily AI.</strong></p>
+  <p>A chat assistant can help list missing details—such as the type of dal, added oil and portion size—but it cannot see hidden ingredients or confirm a consumed weight from a short text description. Its answer should be treated as a starting point for checking, not as a measured nutrient result.<sup><a href="#ref8">8</a></sup></p>
+
+  <figure class="science-figure" data-id="FIG-2" data-clean-src="${foodTasksImg}">
+    <img src="${foodTasksImg}" alt="One meal description leading to four separate tasks: identify foods, measure portions, look up nutrient data and explain information, each requiring a different check." />
+    <figcaption>Figure 2: One meal can lead to several questions. Food recognition is illustrated by the FoodAI research example; nutrient values require a documented composition source and quantities. Diagram based on the FoodAI paper and USDA FoodData Central documentation.<sup><a href="#ref5">5</a></sup><sup><a href="#ref6">6</a></sup></figcaption>
+  </figure>
+
+  <h2>5. What commonly goes wrong?</h2>
+  <h3>Poor or false training data</h3>
+  <p>A model learns from the examples supplied to it. Incorrect labels, unreliable measurements or deliberately manipulated training records can teach the wrong pattern. A model may then repeat errors across many new cases. NIST treats data quality, representativeness and suitability as central to AI evaluation.<sup><a href="#ref7">7</a></sup> In food science, labeling a dish incorrectly or leaving out recipe details can corrupt the answer the model is asked to learn.</p>
+
+  <h3>Missing foods or populations</h3>
+  <p>A model may perform well on familiar examples and poorly on foods, languages, phones or settings it has rarely seen. FoodAI's published training collection emphasized Singaporean foods.<sup><a href="#ref5">5</a></sup> Performance on a different cuisine, such as mixed Indian meals, therefore needs its own evaluation. <strong>A high score from one dataset does not guarantee accuracy everywhere.</strong><sup><a href="#ref7">7</a></sup></p>
+
+  <h3>Too little subject expertise</h3>
+  <p>Building a model requires more than computer skills. People who select data, write food labels, choose a target and judge errors need to understand what the food or health question means. A developer may produce a technically working system while missing edible portion, cooking method, allergy, clinical context or the difference between association and causation. WHO calls for health professionals, researchers and potential users to take part in designing and reviewing health AI.<sup><a href="#ref9">9</a></sup></p>
+
+  <h3>The wrong tool for the question</h3>
+  <p>An analytical model may classify an image or estimate a number. A help bot may write an explanation. A recommendation system may rank options. <strong>Success at one task is not evidence of success at another.</strong> For example, identifying “dal” in a picture does not measure protein intake, and a fluent explanation of diabetes does not validate an individual dietary plan. The task, input and intended use must be specified before choosing a tool.<sup><a href="#ref7">7</a></sup><sup><a href="#ref9">9</a></sup></p>
+
+  <h3>Confident errors and made-up sources</h3>
+  <p>Generative AI can produce a clear, convincing answer that is wrong. It may invent a citation or fill a gap with an unsupported number. NIST calls these confident false outputs <em>confabulations</em>, also known as hallucinations.<sup><a href="#ref8">8</a></sup> A nutrient value, health claim or reference should be checked against the original source before it is used.</p>
+
+  <h3>Privacy and over-reliance</h3>
+  <p>Meal logs, photographs and health records can reveal personal information. Their use requires appropriate handling and permission. People may also trust a polished AI answer too readily and overlook errors. WHO identifies privacy, bias and over-reliance among the risks of AI in health settings.<sup><a href="#ref9">9</a></sup></p>
+
+  <h2>6. How can you judge an AI tool?</h2>
+  <p>Before using an AI output in food or nutrition work, ask five questions:</p>
   <ol>
-    <li>What is the difference between describing a dataset and training a model on it?</li>
-    <li>In a Dry Bean classifier, which variables are features and which variable is the known class label?</li>
-    <li>Why does classification produce a different kind of answer from regression?</li>
-    <li>Why might a model that performs well on its training examples fail on unfamiliar data?</li>
-    <li>Why is it wrong to describe an unvalidated NHANES prediction as a demonstrated clinical application?</li>
+    <li><strong>What is its job?</strong> Is it recognizing, calculating, recommending or generating text?</li>
+    <li><strong>What data does it use?</strong> Are the foods, labels, portions and populations relevant to the question?</li>
+    <li><strong>How was it tested?</strong> Were its answers compared with trustworthy measurements or sources on new examples?</li>
+    <li><strong>Who reviewed it?</strong> Were people with food-science or health expertise involved where the task requires it?</li>
+    <li><strong>Can the answer be checked?</strong> Are the sources traceable, uncertainty visible and personal data handled appropriately?</li>
   </ol>
-  <p><strong>One-mark revision:</strong> Define a feature, a label, a training set and overfitting. <strong>Five-mark revision:</strong> Explain the stages by which a documented food-science dataset can be used to develop and evaluate a supervised-learning model.</p>
 
-  <h2>Takeaway: data become useful ML only through a defined, evaluated task</h2>
-  <p><strong>Article 1 taught us to understand measurements before interpreting them. Article 2 teaches us how those measurements may become examples from which a model learns.</strong> The essential sequence is: define the scientific question, choose features and a meaningful target, prepare suitable data, fit a model, test it on appropriate new examples, and interpret what the errors and limitations mean. Machine learning can assist scientific analysis and prediction; it does not automatically transform observations into trustworthy explanations, causal evidence or clinical decisions.</p>
-
-  <h2>Sources and teaching provenance</h2>
-  <p>This article follows the introductory presentation's progression from Chapter 1 data reasoning into rules versus learning, ML tasks, features and labels, training, testing and overfitting (slides S03A–S04 and S06–S13). Its Dry Bean descriptions refer to the documented public UCI dataset. Figures are adapted explanatory schematics rather than reproduced fitted graphs. No new model performance values, clinical outcomes or participant-level data are presented.</p>
+  <h2>7. Try it yourself: compare an AI answer with its task</h2>
+  <p>Give a text-based AI assistant this prompt: <em>“A photograph shows a bowl of dal and rice. Tell me what you can identify, what you would need to calculate nutrients, and whether this photograph can show the person's diabetes risk.”</em> Use this invented example rather than a personal meal or health record.</p>
   <ol>
-    <li id="ref1"><a href="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1TOT_J.htm" target="_blank" rel="noopener noreferrer">CDC/NCHS. NHANES 2017–2018: Day-1 dietary intake documentation (DR1TOT_J).</a></li>
-    <li id="ref2"><a href="https://wwwn.cdc.gov/nchs/nhanes/tutorials/SampleDesign.aspx" target="_blank" rel="noopener noreferrer">CDC/NCHS. NHANES Tutorials: Sample Design.</a></li>
-    <li id="ref3"><a href="https://csrc.nist.gov/glossary/term/artificial_intelligence" target="_blank" rel="noopener noreferrer">NIST. Glossary: Artificial Intelligence.</a></li>
-    <li id="ref4"><a href="https://csrc.nist.gov/glossary/term/ml" target="_blank" rel="noopener noreferrer">NIST. Glossary: Machine Learning.</a></li>
-    <li id="ref5"><a href="https://archive.ics.uci.edu/dataset/602/dry%2Bbean" target="_blank" rel="noopener noreferrer">UCI Machine Learning Repository. Dry Bean dataset (2020), DOI 10.24432/C50S4B.</a></li>
-    <li id="ref6"><a href="https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets" target="_blank" rel="noopener noreferrer">Google for Developers. Machine Learning Crash Course: Dividing Datasets.</a></li>
-    <li id="ref7"><a href="https://developers.google.com/machine-learning/crash-course/overfitting/overfitting" target="_blank" rel="noopener noreferrer">Google for Developers. Machine Learning Crash Course: Overfitting.</a></li>
+    <li>Separate the assistant's answer into <strong>visible observations</strong>, <strong>needed measurements</strong> and <strong>unsupported claims</strong>.</li>
+    <li>Check whether it asks for portion sizes, recipe details and a suitable food-composition source.</li>
+    <li>If it gives an exact nutrient number or disease-risk estimate, identify the missing information and explain why the number is not established.</li>
+    <li>Decide which part of the task suits an image model, a nutrient database or a qualified health professional.</li>
+  </ol>
+
+  <h2>In brief</h2>
+  <p>AI is a family of systems that use inputs to produce predictions, recommendations, decisions or content. Much of today's AI uses models learned from data, and generative assistants are a highly visible example. AI can help organize records, recognize patterns and support repeated work. Its output remains tied to the task, training data, measurements and expertise behind it. <strong>Choose the tool for the question, then check the answer against evidence.</strong></p>
+
+  <h2>References</h2>
+  <ol>
+    <li id="ref1"><a href="https://oecd.ai/en/ai-publications/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system" target="_blank" rel="noopener noreferrer">OECD. Explanatory memorandum on the updated OECD definition of an AI system (2024).</a></li>
+    <li id="ref2"><a href="https://csrc.nist.gov/glossary/term/machine_learning" target="_blank" rel="noopener noreferrer">NIST. Machine Learning glossary definition.</a></li>
+    <li id="ref3"><a href="https://www.who.int/publications/b/70584" target="_blank" rel="noopener noreferrer">World Health Organization. Ethics and governance of artificial intelligence for health: large multi-modal models (2024).</a></li>
+    <li id="ref4"><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/economy" target="_blank" rel="noopener noreferrer">Stanford Institute for Human-Centered AI. 2026 AI Index Report: Economy chapter.</a></li>
+    <li id="ref5"><a href="https://doi.org/10.1145/3292500.3330734" target="_blank" rel="noopener noreferrer">Sahoo D et al. FoodAI: Food Image Recognition via Deep Learning for Smart Food Logging. ACM SIGKDD (2019).</a></li>
+    <li id="ref6"><a href="https://fdc.nal.usda.gov/data-documentation/" target="_blank" rel="noopener noreferrer">USDA. FoodData Central: data type documentation.</a></li>
+    <li id="ref7"><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/" target="_blank" rel="noopener noreferrer">NIST. AI Risk Management Framework: Core.</a></li>
+    <li id="ref8"><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" target="_blank" rel="noopener noreferrer">NIST. Artificial Intelligence Risk Management Framework: Generative AI Profile (2024).</a></li>
+    <li id="ref9"><a href="https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models" target="_blank" rel="noopener noreferrer">World Health Organization. WHO releases AI ethics and governance guidance for large multi-modal models (2024).</a></li>
   </ol>
 </article>
   `,

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 473" role="img" aria-labelledby="title desc">
+<title id="title">From a meal to a reviewed intake record</title>
+<desc id="desc">The person reports a meal by text, voice or photograph. An app may suggest food names and portions. The person checks hidden ingredients, portions and leftovers. The resulting reviewed intake record can later be matched to nutrient data.</desc>
+<rect width="1200" height="473" rx="20" fill="#f5f7f5"/>
+<text x="40" y="52" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#15363b">From meal to intake record</text>
+<text x="40" y="93" font-family="Arial, sans-serif" font-size="22" fill="#496064">AI can suggest entries; the food and amount still need checking.</text>
+<rect x="40" y="132" width="265" height="230" rx="13" fill="#ffffff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="58" y="171" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">01 REPORT</text>
+<text x="58" y="218" font-family="Arial, sans-serif" font-size="21" fill="#263b42">Text, voice or photo</text>
+<text x="58" y="250" font-family="Arial, sans-serif" font-size="21" fill="#263b42">of a meal</text>
+<text x="58" y="318" font-family="Arial, sans-serif" font-size="20" fill="#496064">What was served?</text>
+<text x="315" y="261" font-family="Arial, sans-serif" font-size="34" fill="#17695f">→</text>
+<rect x="349" y="132" width="265" height="230" rx="13" fill="#ffffff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="367" y="171" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">02 SUGGEST</text>
+<text x="367" y="218" font-family="Arial, sans-serif" font-size="21" fill="#263b42">Possible food names</text>
+<text x="367" y="250" font-family="Arial, sans-serif" font-size="21" fill="#263b42">and portion choices</text>
+<text x="367" y="318" font-family="Arial, sans-serif" font-size="20" fill="#496064">What might be missing?</text>
+<text x="624" y="261" font-family="Arial, sans-serif" font-size="34" fill="#17695f">→</text>
+<rect x="658" y="132" width="265" height="230" rx="13" fill="#ffffff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="676" y="171" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">03 CHECK</text>
+<text x="676" y="218" font-family="Arial, sans-serif" font-size="21" fill="#263b42">Ingredients, amounts</text>
+<text x="676" y="250" font-family="Arial, sans-serif" font-size="21" fill="#263b42">and leftovers</text>
+<text x="676" y="318" font-family="Arial, sans-serif" font-size="20" fill="#496064">What was eaten?</text>
+<text x="933" y="261" font-family="Arial, sans-serif" font-size="34" fill="#17695f">→</text>
+<rect x="967" y="132" width="193" height="230" rx="13" fill="#ffffff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="985" y="171" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">04 SAVE</text>
+<text x="985" y="218" font-family="Arial, sans-serif" font-size="21" fill="#263b42">Reviewed</text>
+<text x="985" y="250" font-family="Arial, sans-serif" font-size="21" fill="#263b42">intake record</text>
+<text x="985" y="318" font-family="Arial, sans-serif" font-size="20" fill="#496064">Ready for analysis</text>
+<text x="40" y="414" font-family="Arial, sans-serif" font-size="20" fill="#496064">A photo of a full plate cannot show whether the person ate all of it.</text>
+<text x="40" y="443" font-family="Arial, sans-serif" font-size="20" fill="#496064">Nutrient calculation begins only after food identity and quantity are sufficiently described.</text>
+</svg>

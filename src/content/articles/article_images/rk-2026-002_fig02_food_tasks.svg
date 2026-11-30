@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" role="img" aria-labelledby="title desc">
+  <title id="title">One meal leads to different information tasks</title>
+  <desc id="desc">A meal photo or description can support four distinct tasks: food recognition, portion measurement, nutrient lookup and explanation. Each task requires a different input and verification.</desc>
+  <rect width="760" height="540" fill="#f8f9fa"/>
+  <g font-family="Arial, sans-serif" fill="#212529" text-anchor="middle">
+    <rect x="110" y="16" width="540" height="67" rx="8" fill="#e4ecff" stroke="#212529" stroke-width="3"/>
+    <text x="380" y="45" font-size="24" font-weight="700">Meal: rice, dal and vegetables</text>
+    <text x="380" y="67" font-size="16">Image or short description</text>
+    <rect x="35" y="131" width="315" height="130" rx="8" fill="#ffffff" stroke="#212529" stroke-width="3"/>
+    <text x="192" y="165" font-size="21" font-weight="700">Recognize foods</text>
+    <text x="192" y="193" font-size="16">Image model suggests labels</text>
+    <text x="192" y="226" font-size="15">Check against actual ingredients</text>
+    <rect x="410" y="131" width="315" height="130" rx="8" fill="#ffffff" stroke="#212529" stroke-width="3"/>
+    <text x="567" y="165" font-size="21" font-weight="700">Measure portions</text>
+    <text x="567" y="193" font-size="16">Grams served and eaten</text>
+    <text x="567" y="226" font-size="15">Check with a suitable measure</text>
+    <rect x="35" y="326" width="315" height="130" rx="8" fill="#e9f6ed" stroke="#212529" stroke-width="3"/>
+    <text x="192" y="360" font-size="21" font-weight="700">Look up nutrients</text>
+    <text x="192" y="388" font-size="16">Food-composition record</text>
+    <text x="192" y="421" font-size="15">Check food match and units</text>
+    <rect x="410" y="326" width="315" height="130" rx="8" fill="#fff1d8" stroke="#212529" stroke-width="3"/>
+    <text x="567" y="360" font-size="21" font-weight="700">Explain information</text>
+    <text x="567" y="388" font-size="16">Chat assistant drafts text</text>
+    <text x="567" y="421" font-size="15">Check facts and citations</text>
+    <text x="380" y="496" font-size="17" font-weight="700">A label, a measured amount, a database value and an explanation</text>
+    <text x="380" y="519" font-size="17" font-weight="700">are different outputs.</text>
+  </g>
+</svg>

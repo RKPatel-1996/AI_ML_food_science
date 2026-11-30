@@ -1,17 +1,17 @@
 // AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 export const ARTICLE_MANIFEST = [
   {
-    "id": "RK-2026-002",
-    "title": "From Health Data to Machine Learning: How Computers Learn from Examples",
-    "date": "2026-11-26",
+    "id": "RK-2026-006",
+    "title": "From Food Records to Nutrient Estimates: Software and AI",
+    "date": "2026-11-30",
     "tags": [
-      "#MachineLearning",
-      "#HealthData",
-      "#FoodScience",
-      "#ModelValidation"
+      "#NutrientAnalysis",
+      "#FoodComposition",
+      "#NutritionSoftware",
+      "#ArtificialIntelligence"
     ],
-    "excerpt": "A direct continuation of the introductory health-data lesson. Students learn how an observed dataset becomes a machine-learning task: defining a prediction question, selecting features and labels, fitting a model, and evaluating it on unseen records. Examples connect the previous NHANES lesson to the documented UCI Dry Bean dataset and explain classification, regression, clustering, overfitting, and scientific limitations without claiming unperformed analyses.",
-    "readTime": "23 min",
+    "excerpt": "Follow a recorded Indian meal through food matching, recipe and portion calculations, and software checks to understand how nutrient estimates are made.",
+    "readTime": "18 min",
     "type": "report",
     "template": "standard",
     "author": {
@@ -20,21 +20,64 @@ export const ARTICLE_MANIFEST = [
       "avatar": "https://github.com/RKPatel-1996.png",
       "affiliation": "Gujarat University"
     },
-    "modulePath": "./articles/rk-2026-002.ts"
+    "modulePath": "./articles/rk-2026-006.ts"
+  },
+  {
+    "id": "RK-2026-005",
+    "title": "Dietary Assessment Apps: Measuring What People Eat",
+    "date": "2026-11-30",
+    "tags": [
+      "#DietaryAssessment",
+      "#NutritionApps",
+      "#FoodScience",
+      "#ArtificialIntelligence"
+    ],
+    "excerpt": "Learn how researchers record what people eat, what dietary apps can assist with, and how to judge food and portion estimates before using them as evidence.",
+    "readTime": "17 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-005.ts"
+  },
+  {
+    "id": "RK-2026-004",
+    "title": "Big Data in Food and Health Sciences: From Scientific Observations to Useful Evidence",
+    "date": "2026-11-30",
+    "tags": [
+      "#BigData",
+      "#FoodScience",
+      "#ResearchData",
+      "#DataQuality"
+    ],
+    "excerpt": "Learn what food and health data represent, when a dataset becomes a big-data problem, and how quality, governance and standards shape scientific use.",
+    "readTime": "22 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-004.ts"
   },
   {
     "id": "RK-2026-003",
-    "title": "AI in Dietary Assessment: Food Recognition, Portion Estimation and Nutrient Analysis",
-    "date": "2026-11-26",
+    "title": "How Machine Learning Works: A Guide for Food Scientists",
+    "date": "2026-11-30",
     "tags": [
-      "#DietaryAssessment",
-      "#FoodRecognition",
-      "#NutrientAnalysis",
-      "#FoodAI",
-      "#FoodScience"
+      "#MachineLearning",
+      "#FoodScience",
+      "#DataCollection",
+      "#ModelEvaluation"
     ],
-    "excerpt": "How can a photograph or dietary record become a defensible estimate of nutrient intake? This introductory article connects the machine-learning concepts of classification and regression to dietary-assessment apps, nutrient-analysis software, food-composition databases and portion estimation. It examines the published FoodAI system, FRANI validation evidence, and an Indian mixed-meal example, emphasizing measurement error and scientific verification.",
-    "readTime": "29 min",
+    "excerpt": "Follow a bean-classification project from the scientific question to data collection, model development and independent testing. Learn what to ask an ML specialist before approving a tool.",
+    "readTime": "18 min",
     "type": "report",
     "template": "standard",
     "author": {
@@ -46,17 +89,39 @@ export const ARTICLE_MANIFEST = [
     "modulePath": "./articles/rk-2026-003.ts"
   },
   {
-    "id": "RK-2026-001",
-    "title": "Why Do Health Sciences Need AI? From Research Questions to Reliable Data",
-    "date": "2026-10-22",
+    "id": "RK-2026-002",
+    "title": "What Is Artificial Intelligence? A Food Science Introduction",
+    "date": "2026-11-30",
     "tags": [
-      "#AIHealthSciences",
-      "#NHANES",
-      "#HealthData",
-      "#FoodScience"
+      "#ArtificialIntelligence",
+      "#MachineLearning",
+      "#FoodScience",
+      "#AIForNutrition"
     ],
-    "excerpt": "An introductory lesson on why artificial intelligence and data-driven methods matter in health sciences. Using descriptive observations from the 2017–2018 National Health and Nutrition Examination Survey, students learn how research questions, measurements, missing data, denominators, and validation shape scientific interpretation. The article distinguishes statistical description from machine-learning prediction and explains why neither replaces sound research design.",
-    "readTime": "16 min",
+    "excerpt": "A clear introduction to artificial intelligence: what AI systems do, which kinds people use, where they help, and why data quality, subject expertise and independent checking matter in food science and health.",
+    "readTime": "15 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-002.ts"
+  },
+  {
+    "id": "RK-2026-001",
+    "title": "Syllabus",
+    "date": "2026-11-30",
+    "tags": [
+      "#Syllabus",
+      "#MSC-FNS-106",
+      "#ArtificialIntelligence",
+      "#Nutrition"
+    ],
+    "excerpt": "MSC-FNS-106 — Research Methodology, Scientific Writing & Artificial Intelligence in Nutrition. Specified Unit II: Artificial Intelligence in Nutrition.",
+    "readTime": "2 min",
     "type": "report",
     "template": "standard",
     "author": {

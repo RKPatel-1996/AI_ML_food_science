@@ -146,6 +146,10 @@ export const Home: React.FC = () => {
                   <ArticleRow article={article} />
               </Link>
             ))
+        ) : ARTICLES.length === 0 ? (
+            <div className="py-16 text-center font-mono border-b-2 border-ink dark:border-white">
+                <p className="text-pencil dark:text-gray-400">NEW ARTICLES IN PROGRESS</p>
+            </div>
         ) : (
             <div className="py-16 text-center font-mono border-b-2 border-ink dark:border-white">
                 <p className="text-pencil dark:text-gray-400 mb-4">ERROR: NO RECORDS FOUND</p>

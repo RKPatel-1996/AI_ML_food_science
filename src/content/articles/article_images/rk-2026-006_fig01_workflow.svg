@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 444" role="img" aria-labelledby="title desc">
+<title id="title">From reviewed food record to nutrient estimate</title>
+<desc id="desc">A five-step path from the reviewed meal record through a matching food or recipe, amount and units, nutrient calculation, and review of the estimate and its sources.</desc>
+<rect width="1200" height="444" rx="20" fill="#f5f7f5"/>
+<text x="40" y="55" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#15363b">From food record to nutrient estimate</text>
+<text x="40" y="96" font-family="Arial, sans-serif" font-size="21" fill="#496064">Each step carries its assumptions into the total.</text>
+<rect x="40" y="145" width="208" height="210" rx="13" fill="#fff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="55" y="183" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17695f">01 RECORD</text>
+<text x="55" y="231" font-family="Arial, sans-serif" font-size="20" fill="#263b42">Food and amount</text>
+<text x="55" y="262" font-family="Arial, sans-serif" font-size="20" fill="#263b42">actually eaten</text>
+<text x="55" y="322" font-family="Arial, sans-serif" font-size="18" fill="#496064">Dal: half the bowl</text>
+<text x="257" y="262" font-family="Arial, sans-serif" font-size="32" fill="#17695f">→</text>
+<rect x="293" y="145" width="208" height="210" rx="13" fill="#fff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="308" y="183" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17695f">02 MATCH</text>
+<text x="308" y="231" font-family="Arial, sans-serif" font-size="20" fill="#263b42">Suitable food</text>
+<text x="308" y="262" font-family="Arial, sans-serif" font-size="20" fill="#263b42">or recipe entry</text>
+<text x="308" y="322" font-family="Arial, sans-serif" font-size="18" fill="#496064">Cooked, not raw?</text>
+<text x="510" y="262" font-family="Arial, sans-serif" font-size="32" fill="#17695f">→</text>
+<rect x="546" y="145" width="208" height="210" rx="13" fill="#fff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="561" y="183" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17695f">03 CHECK</text>
+<text x="561" y="231" font-family="Arial, sans-serif" font-size="20" fill="#263b42">Edible weight</text>
+<text x="561" y="262" font-family="Arial, sans-serif" font-size="20" fill="#263b42">and units</text>
+<text x="561" y="322" font-family="Arial, sans-serif" font-size="18" fill="#496064">100 g eaten?</text>
+<text x="763" y="262" font-family="Arial, sans-serif" font-size="32" fill="#17695f">→</text>
+<rect x="799" y="145" width="163" height="210" rx="13" fill="#fff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="814" y="183" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17695f">04 SUM</text>
+<text x="814" y="231" font-family="Arial, sans-serif" font-size="19" fill="#263b42">Scale per-100-g</text>
+<text x="814" y="262" font-family="Arial, sans-serif" font-size="19" fill="#263b42">values; sum</text>
+<text x="814" y="322" font-family="Arial, sans-serif" font-size="18" fill="#496064">g × value</text>
+<text x="971" y="262" font-family="Arial, sans-serif" font-size="32" fill="#17695f">→</text>
+<rect x="1007" y="145" width="153" height="210" rx="13" fill="#fff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="1022" y="183" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17695f">05 REVIEW</text>
+<text x="1022" y="231" font-family="Arial, sans-serif" font-size="19" fill="#263b42">Estimate</text>
+<text x="1022" y="262" font-family="Arial, sans-serif" font-size="19" fill="#263b42">and sources</text>
+<text x="1022" y="322" font-family="Arial, sans-serif" font-size="18" fill="#496064">Traceable?</text>
+<text x="40" y="406" font-family="Arial, sans-serif" font-size="20" fill="#496064">A precise calculation cannot correct a missing ingredient or a mismatched food entry.</text>
+</svg>

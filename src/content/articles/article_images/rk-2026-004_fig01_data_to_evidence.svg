@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 391" role="img" aria-labelledby="title desc">
+<title id="title">From data to scientific interpretation</title><desc id="desc">Milk sample: hypothetical pH measurements. 01  RECORD: Initial pH: 6.7 Later pH: 6.3; 02  COMPARE: The recorded pH decreased. Check measurement conditions.; 03  INTERPRET: Why did it decrease? Further evidence is needed.</desc>
+<rect width="1200" height="391" rx="20" fill="#f5f7f5"/>
+<text x="40" y="50" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#15363b">From data to scientific interpretation</text>
+<text x="40" y="89" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#496064">Milk sample: hypothetical pH measurements</text>
+<rect x="40.0" y="120" width="361.3333333333333" height="156" rx="12" fill="white" stroke="#c4d3d0" stroke-width="2"/>
+<text x="58.0" y="154" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">01  RECORD</text>
+<text x="58.0" y="190" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#263b42">Initial pH: 6.7</text>
+<text x="58.0" y="217" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#263b42">Later pH: 6.3</text>
+<rect x="419.3333333333333" y="120" width="361.3333333333333" height="156" rx="12" fill="white" stroke="#c4d3d0" stroke-width="2"/>
+<text x="437.3333333333333" y="154" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">02  COMPARE</text>
+<text x="437.3333333333333" y="190" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#263b42">The recorded pH decreased.</text>
+<text x="437.3333333333333" y="217" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#263b42">Check measurement conditions.</text>
+<rect x="798.6666666666666" y="120" width="361.3333333333333" height="156" rx="12" fill="white" stroke="#c4d3d0" stroke-width="2"/>
+<text x="816.6666666666666" y="154" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">03  INTERPRET</text>
+<text x="816.6666666666666" y="190" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#263b42">Why did it decrease?</text>
+<text x="816.6666666666666" y="217" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#263b42">Further evidence is needed.</text>
+<text x="40" y="363" font-family="Arial, sans-serif" font-size="20" font-weight="500" fill="#496064">Observation ≠ explanation. The readings do not establish a cause.</text>
+</svg>

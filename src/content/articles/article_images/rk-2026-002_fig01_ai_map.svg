@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" role="img" aria-labelledby="title desc">
+  <title id="title">A simple map of artificial intelligence</title>
+  <desc id="desc">AI is the broad field. One branch uses human-written rules. Another uses machine learning from examples. Machine learning can support predictive models and generative models, which produce different outputs.</desc>
+  <rect width="760" height="500" fill="#f8f9fa"/>
+  <g font-family="Arial, sans-serif" fill="#212529" text-anchor="middle">
+    <rect x="220" y="22" width="320" height="82" rx="8" fill="#e4ecff" stroke="#212529" stroke-width="3"/>
+    <text x="380" y="56" font-size="25" font-weight="700">Artificial intelligence</text>
+    <text x="380" y="83" font-size="16">Systems that produce useful outputs</text>
+    <rect x="38" y="182" width="300" height="94" rx="8" fill="#ffffff" stroke="#212529" stroke-width="3"/>
+    <text x="188" y="217" font-size="22" font-weight="700">Rules written by people</text>
+    <text x="188" y="247" font-size="16">Example: a defined decision rule</text>
+    <rect x="422" y="182" width="300" height="94" rx="8" fill="#ffffff" stroke="#212529" stroke-width="3"/>
+    <text x="572" y="217" font-size="22" font-weight="700">Machine learning</text>
+    <text x="572" y="247" font-size="16">Models learn from examples</text>
+    <rect x="398" y="354" width="154" height="105" rx="8" fill="#e9f6ed" stroke="#212529" stroke-width="3"/>
+    <text x="475" y="390" font-size="19" font-weight="700">Predictive</text>
+    <text x="475" y="418" font-size="15">Label or number</text>
+    <text x="475" y="440" font-size="15">for a new input</text>
+    <rect x="592" y="354" width="154" height="105" rx="8" fill="#fff1d8" stroke="#212529" stroke-width="3"/>
+    <text x="669" y="390" font-size="19" font-weight="700">Generative</text>
+    <text x="669" y="418" font-size="15">New text, image</text>
+    <text x="669" y="440" font-size="15">or other content</text>
+  </g>
+  <g fill="none" stroke="#212529" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380 104v32H188v35"/><path d="m178 160 10 11 10-11"/>
+    <path d="M380 136h192v35"/><path d="m562 160 10 11 10-11"/>
+    <path d="M572 276v39H475v28"/><path d="m465 332 10 11 10-11"/>
+    <path d="M572 315h97v28"/><path d="m659 332 10 11 10-11"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to ask about diet</title>
+<desc id="desc">A 24-hour recall asks after eating about yesterday. A food record is completed while eating across selected days. A food frequency questionnaire asks about usual frequency over weeks or months. Each method answers a different time-window question.</desc>
+<rect width="1200" height="440" rx="20" fill="#f5f7f5"/>
+<text x="40" y="53" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#15363b">The question sets the recording window</text>
+<text x="40" y="95" font-family="Arial, sans-serif" font-size="22" fill="#496064">A method is useful when its time window matches the scientific purpose.</text>
+<rect x="40" y="130" width="358" height="233" rx="13" fill="#ffffff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="61" y="168" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">24-HOUR RECALL</text>
+<text x="61" y="210" font-family="Arial, sans-serif" font-size="23" fill="#263b42">After the meal</text>
+<text x="61" y="246" font-family="Arial, sans-serif" font-size="21" fill="#263b42">Describe yesterday's foods,</text>
+<text x="61" y="275" font-family="Arial, sans-serif" font-size="21" fill="#263b42">drinks and portions.</text>
+<text x="61" y="332" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#15363b">One day's reported intake</text>
+<rect x="421" y="130" width="358" height="233" rx="13" fill="#ffffff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="442" y="168" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">FOOD RECORD</text>
+<text x="442" y="210" font-family="Arial, sans-serif" font-size="23" fill="#263b42">As eating happens</text>
+<text x="442" y="246" font-family="Arial, sans-serif" font-size="21" fill="#263b42">Write or photograph foods</text>
+<text x="442" y="275" font-family="Arial, sans-serif" font-size="21" fill="#263b42">and amounts on selected days.</text>
+<text x="442" y="332" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#15363b">Current short-term intake</text>
+<rect x="802" y="130" width="358" height="233" rx="13" fill="#ffffff" stroke="#c4d3d0" stroke-width="2"/>
+<text x="823" y="168" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17695f">FOOD FREQUENCY</text>
+<text x="823" y="210" font-family="Arial, sans-serif" font-size="23" fill="#263b42">Over a longer period</text>
+<text x="823" y="246" font-family="Arial, sans-serif" font-size="21" fill="#263b42">Report how often listed foods</text>
+<text x="823" y="275" font-family="Arial, sans-serif" font-size="21" fill="#263b42">are usually consumed.</text>
+<text x="823" y="332" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#15363b">Habitual frequency</text>
+<text x="40" y="407" font-family="Arial, sans-serif" font-size="20" fill="#496064">No single instrument captures every meal, quantity and long-term pattern equally well.</text>
+</svg>

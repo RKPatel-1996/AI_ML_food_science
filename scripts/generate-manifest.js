@@ -33,7 +33,7 @@ function generateManifest() {
   manifest.sort((a, b) => {
     const da = new Date(a.date).getTime() || 0;
     const db = new Date(b.date).getTime() || 0;
-    return db - da; // descending
+    return db - da || b.id.localeCompare(a.id); // newest date, then highest article ID
   });
 
   const content = `// AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.

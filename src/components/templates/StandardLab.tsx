@@ -143,7 +143,7 @@ export const StandardLab: React.FC<StandardLabProps> = ({
               <span>INDEX</span>
             </button>
             <div className="font-mono text-[10px] text-pencil dark:text-gray-400 uppercase tracking-widest hidden sm:flex items-center gap-2">
-              <span>MANUSCRIPT // {article.id.toUpperCase()}</span>
+              <span>MANUSCRIPT</span>
             </div>
           </nav>
           
