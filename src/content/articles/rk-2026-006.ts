@@ -20,7 +20,7 @@ const article: Article = {
   excerpt: `Follow a recorded Indian meal through food matching, recipe and portion calculations, and software checks to understand how nutrient estimates are made.`,
   content: `
 <article>
-  <p>In <a href="/articles/RK-2026-005">article 005</a>, a participant was served two rotis, dal, vegetable sabzi and tea with milk and sugar. They ate both rotis, about half the dal, all the sabzi and the tea. An app had logged a full bowl of dal and black tea. Before asking how much protein or iron the lunch supplied, we must correct that food record. A nutrient total calculated from the wrong meal is still a total for the wrong meal.</p>
+  <p>In <a href="${import.meta.env.BASE_URL}articles/RK-2026-005">article 005</a>, a participant was served two rotis, dal, vegetable sabzi and tea with milk and sugar. They ate both rotis, about half the dal, all the sabzi and the tea. An app had logged a full bowl of dal and black tea. Before asking how much protein or iron the lunch supplied, we must correct that food record. A nutrient total calculated from the wrong meal is still a total for the wrong meal.</p>
   <p>This article follows the next step: how a food scientist turns a reviewed record into a <strong>nutrient estimate</strong>, what software can assist with, and how to judge whether the output is usable.</p>
 
   <h2>Learning objectives</h2>

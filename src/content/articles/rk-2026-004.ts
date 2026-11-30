@@ -23,7 +23,7 @@ const article: Article = {
   content: `
 <article>
 <p>Imagine that a nutrition researcher wants to understand the relationship between breakfast habits and blood glucose. The researcher records what participants eat, measures their blood glucose and notes when the measurements are taken. A food scientist investigating the same breakfast might instead measure its carbohydrate content, moisture or microbial quality. Both are collecting data, but the data describe different things and answer different questions.</p>
-<p>The <a href="/articles/RK-2026-003">previous article on machine learning</a> explained how examples are used to fit a model. Before building such a model, however, we need to understand those examples. What do they represent? How were they collected? Can they be combined with other records? And are we allowed to use them for the proposed research?</p>
+<p>The <a href="${import.meta.env.BASE_URL}articles/RK-2026-003">previous article on machine learning</a> explained how examples are used to fit a model. Before building such a model, however, we need to understand those examples. What do they represent? How were they collected? Can they be combined with other records? And are we allowed to use them for the proposed research?</p>
 <p>These questions become especially important when data are collected from thousands of people, laboratories, hospitals or digital devices.</p>
 <h2>Learning objectives</h2>
 <p>After reading this article, you should be able to explain what scientific data are, recognize common forms and sources of food and health data, describe what makes a big-data problem, distinguish data-governance policies from technical standards, and assess whether a dataset is suitable for a research or AI application.</p>

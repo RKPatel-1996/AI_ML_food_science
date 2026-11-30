@@ -21,7 +21,7 @@ const article: Article = {
   content: `
 <article>
   <p>A participant says that lunch was two rotis, dal, vegetable sabzi and tea. A photograph shows the plate before eating. What should a researcher record? The photograph may show the rotis, but it cannot reveal the oil in the sabzi, the sugar in the tea or how much dal remained in the bowl. Even a simple question about lunch needs careful measurement.</p>
-  <p>The <a href="/articles/RK-2026-004">previous article on scientific data</a> asked what each record represents. Here the record concerns <strong>food actually consumed by a person</strong>. An app may make the reporting easier, but the scientific question still determines what must be collected.</p>
+  <p>The <a href="${import.meta.env.BASE_URL}articles/RK-2026-004">previous article on scientific data</a> asked what each record represents. Here the record concerns <strong>food actually consumed by a person</strong>. An app may make the reporting easier, but the scientific question still determines what must be collected.</p>
 
   <h2>Learning objectives</h2>
   <p>After reading, you should be able to explain dietary assessment, select an appropriate recording method, describe how an app and AI can assist, and identify the checks needed before an app record is used in research or nutrition practice.</p>
@@ -79,7 +79,7 @@ const article: Article = {
     <img src="${pipelineImg}" alt="A person reports food by text, voice or photograph; an app suggests food names and portions; the person checks ingredients, amounts and leftovers; the reviewed record is saved for later nutrient analysis." />
     <figcaption>Figure 2: An AI-assisted entry still needs a check of ingredients, portions and leftovers. Only the reviewed intake record is ready for the nutrient-matching step in article 006.</figcaption>
   </figure>
-  <p>The choice of AI model depends on the input: a photograph can support image recognition, spoken reporting needs speech recognition, and free text may need language processing. <a href="/articles/RK-2026-003">Article 003</a> explains how the research question determines the model task and the data needed to test it. A food scientist can specify the foods, portion measures and correct answers without training the model personally.</p>
+  <p>The choice of AI model depends on the input: a photograph can support image recognition, spoken reporting needs speech recognition, and free text may need language processing. <a href="${import.meta.env.BASE_URL}articles/RK-2026-003">Article 003</a> explains how the research question determines the model task and the data needed to test it. A food scientist can specify the foods, portion measures and correct answers without training the model personally.</p>
 
   <h2>6. What can go wrong, and what should be considered?</h2>
   <p>Errors can arise before any nutrient value is calculated. The table follows the lunch example so that each failure has a practical check.</p>
@@ -96,7 +96,7 @@ const article: Article = {
     </tbody>
   </table>
   <p>Self-reported diet can be incomplete even when the app works as designed. A person may forget an item, estimate a portion poorly or change what they eat while recording it. Some errors may differ by participant group or type of meal. NCI's method guidance therefore treats measurement error as part of interpreting dietary evidence, not simply as a software fault.<sup><a href="#ref1">1</a>, <a href="#ref2">2</a>, <a href="#ref6">6</a></sup></p>
-  <p>Diet and meal photographs may also reveal personal information. A study must decide who can see records, where they are stored, how long they are retained and whether the participant agreed to the intended use. An ethics-approved protocol is needed where applicable; a general app account is not a substitute for research permission. The <a href="/articles/RK-2026-004">data-governance discussion in article 004</a> provides the broader context.<sup><a href="#ref14">14</a></sup></p>
+  <p>Diet and meal photographs may also reveal personal information. A study must decide who can see records, where they are stored, how long they are retained and whether the participant agreed to the intended use. An ethics-approved protocol is needed where applicable; a general app account is not a substitute for research permission. The <a href="${import.meta.env.BASE_URL}articles/RK-2026-004">data-governance discussion in article 004</a> provides the broader context.<sup><a href="#ref14">14</a></sup></p>
 
   <h2>7. How should a food scientist evaluate an app?</h2>
   <p>Start with the decision the record will support. A tool used to describe broad meal patterns has different requirements from one used to estimate grams of a nutrient. Specify the age group, languages, foods, devices and setting before testing. Include ordinary mixed dishes and less common foods, not only meals that are easy to photograph.</p>

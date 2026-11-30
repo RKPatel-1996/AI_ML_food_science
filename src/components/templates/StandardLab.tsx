@@ -215,7 +215,7 @@ export const StandardLab: React.FC<StandardLabProps> = ({
             <div>
               {prevArticle ? (
                 <a 
-                  href={`/articles/${prevArticle.id}`}
+                  href={`${import.meta.env.BASE_URL}articles/${prevArticle.id}`}
                   onClick={(e) => {
                     e.preventDefault();
                     navigate(`/articles/${prevArticle.id}`);
@@ -239,7 +239,7 @@ export const StandardLab: React.FC<StandardLabProps> = ({
 
             <div className="flex items-center justify-center">
               <a 
-                href="/"
+                href={import.meta.env.BASE_URL}
                 onClick={(e) => {
                   e.preventDefault();
                   onBack();
@@ -255,7 +255,7 @@ export const StandardLab: React.FC<StandardLabProps> = ({
             <div className="text-right">
               {nextArticle ? (
                 <a 
-                  href={`/articles/${nextArticle.id}`}
+                  href={`${import.meta.env.BASE_URL}articles/${nextArticle.id}`}
                   onClick={(e) => {
                     e.preventDefault();
                     navigate(`/articles/${nextArticle.id}`);
