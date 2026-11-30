@@ -1,6 +1,29 @@
 // AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 export const ARTICLE_MANIFEST = [
   {
+    "id": "RK-2026-007",
+    "title": "Personalized Nutrition and Artificial Intelligence: How It Works, What the Evidence Shows, and Where It Can Fail",
+    "date": "2026-11-30",
+    "tags": [
+      "#PersonalizedNutrition",
+      "#PrecisionNutrition",
+      "#MachineLearning",
+      "#NutritionResearch",
+      "#EvidenceBasedPractice"
+    ],
+    "excerpt": "Personalized nutrition adapts dietary advice to individual needs, measurements, habits, and circumstances; artificial intelligence may help predict how people respond to foods. This article explains how dietary data become model inputs, why predictions are not dietary prescriptions, and what trials such as Food4Me, PREDICT, the Personal Diet Study, and ZOE METHOD actually established. It also provides a practical framework for evaluating accuracy, nutritional safety, fairness, privacy, feasibility, and clinical benefit.",
+    "readTime": "34 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-007.ts"
+  },
+  {
     "id": "RK-2026-006",
     "title": "From Food Records to Nutrient Estimates: Software and AI",
     "date": "2026-11-30",
