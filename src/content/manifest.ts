@@ -1,6 +1,29 @@
 // AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 export const ARTICLE_MANIFEST = [
   {
+    "id": "RK-2026-008",
+    "title": "Predictive Modelling for Health Outcomes: AI in Obesity, Diabetes Nutrition and Food Recommendations",
+    "date": "2026-12-01",
+    "tags": [
+      "#PredictiveModelling",
+      "#MachineLearning",
+      "#ObesityManagement",
+      "#DiabetesNutrition",
+      "#FoodRecommendationSystems"
+    ],
+    "excerpt": "Predictive modelling uses information available at a defined time to estimate an unknown health outcome. This article explains how AI contributes to prediction, what model performance actually means, and how published studies apply these methods to weight management and diabetes-related nutrition. It also distinguishes food preferences from health-outcome predictions in recommendation systems and provides a practical framework for judging model reliability and clinical usefulness.",
+    "readTime": "29 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-008.ts"
+  },
+  {
     "id": "RK-2026-007",
     "title": "Personalized Nutrition and Artificial Intelligence: How It Works, What the Evidence Shows, and Where It Can Fail",
     "date": "2026-11-30",
