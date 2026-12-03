@@ -1,6 +1,75 @@
 // AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 export const ARTICLE_MANIFEST = [
   {
+    "id": "RK-2026-011",
+    "title": "Making AI Workflows Reliable: Harnesses, Guardrails, Verification and Scientific Governance",
+    "date": "2026-12-03",
+    "tags": [
+      "#AIHarness",
+      "#AIGovernance",
+      "#AIAgents",
+      "#ScientificIntegrity",
+      "#NutritionResearch"
+    ],
+    "excerpt": "An AI model is only one component of a reliable research workflow. This article explains harnesses, tools, context management, permissions, verification and scientific governance, drawing on published evidence and institutional guidance. A practical nutrition evidence-review example demonstrates how to preserve original records, check outputs and maintain accountable human oversight.",
+    "readTime": "30 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-011.ts"
+  },
+  {
+    "id": "RK-2026-010",
+    "title": "Chatbots, AI Agents and Plugins: Practical AI Tools for Food and Nutrition Science",
+    "date": "2026-12-02",
+    "tags": [
+      "#ChatGPT",
+      "#AIAgents",
+      "#AIPlugins",
+      "#ScientificIntegrity",
+      "#NutritionResearch"
+    ],
+    "excerpt": "Chatbots, AI agents and connected tools can assist with scientific literature searches, data analysis and food-related tasks. This article explains their different capabilities and examines documented failures involving fabricated references, unsafe dietary advice, clinical harm and unauthorized software actions. A practical nutrition research workflow shows how to check sources, calculations and permissions before accepting AI-assisted work.",
+    "readTime": "33 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-010.ts"
+  },
+  {
+    "id": "RK-2026-009",
+    "title": "Exploring AI Models for Food and Nutrition Science: Hugging Face, FoodAI and Computer Vision",
+    "date": "2026-12-02",
+    "tags": [
+      "#HuggingFace",
+      "#FoodRecognition",
+      "#ComputerVision",
+      "#FoodAI",
+      "#ModelEvaluation"
+    ],
+    "excerpt": "Food-science students need to identify the right AI task before selecting a model. This article explains how to explore models, datasets and Spaces on Hugging Face; compares classification, detection and segmentation; and examines the published FoodAI research example. Food-101, FoodLens and Nutrition5k illustrate why dataset coverage, portion measurements and independent validation matter when applying AI to nutrition questions.",
+    "readTime": "27 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-009.ts"
+  },
+  {
     "id": "RK-2026-008",
     "title": "Predictive Modelling for Health Outcomes: AI in Obesity, Diabetes Nutrition and Food Recommendations",
     "date": "2026-12-01",
