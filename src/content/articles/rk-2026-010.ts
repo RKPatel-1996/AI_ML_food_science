@@ -1,4 +1,10 @@
 import { Article } from "../../lib/types";
+import figure1Img from "./article_images/rk-2026-010_fig01_model_to_application.png";
+import figure2Img from "./article_images/rk-2026-010_fig02_chatbot_vs_agent.png";
+import figure3Img from "./article_images/rk-2026-010_fig03_plugins_extend_capabilities.png";
+import figure4Img from "./article_images/rk-2026-010_fig04_failure_types.png";
+import figure5Img from "./article_images/rk-2026-010_fig05_documented_failures.png";
+import figure6Img from "./article_images/rk-2026-010_fig06_verified_research_workflow.png";
 
 const article: Article = {
   id: "RK-2026-010",
@@ -33,6 +39,10 @@ const article: Article = {
   <p>Article 009 described how trained models can classify food images, process language and estimate numerical outcomes. A model is the computational component that maps inputs to outputs. An application provides an interface, supplies information to the model, and may invoke other software to help complete a task. The application and the model are therefore not interchangeable terms.</p>
   <p>For example, a food-image classifier may return a candidate food category. A food-logging application can present the candidate, ask the user to correct it and save the resulting record. A conversational application can explain the classification or help the user organize records. A tool-enabled workflow can additionally query a food database or run a calculation. Each added capability introduces a new dependency: the correct record must be retrieved, the calculation must be appropriate and the stored information must remain accurate.</p>
   <p>Do not infer that a system can perform every action that its interface can describe. Text stating that a file was modified is not evidence that a file was modified. Conversely, an authorized tool can change external data even if the resulting explanation is incomplete. A scientific workflow needs to distinguish generated statements from verifiable external events.</p>
+  <figure class="science-figure" data-id="FIG-1" data-clean-src="${figure1Img}">
+    <img src="${figure1Img}" alt="A central trained model connected to a conversational application, a tool-enabled assistant and an agent-assisted workflow, with distinct outputs and permissions." />
+    <figcaption>Figure 1: A trained AI model can be used within different applications. A conversational interface can supply requests to a model, while tool-enabled and agent-assisted applications may retrieve information or coordinate permitted operations. External capabilities depend on actual configuration and authorization.</figcaption>
+  </figure>
   <h2 id="chatbots">2. What is an AI chatbot?</h2>
   <p>A chatbot is software that communicates through conversation. Earlier chatbots could rely on fixed rules or scripted responses. Modern generative chatbots commonly use a large language model (LLM), a model trained to process and generate language. ChatGPT, Claude and Gemini are examples of conversational AI products; the precise models, tools and features they expose vary. A chatbot is not necessarily an LLM, and a model can be used without a chat interface.</p>
   <p>When an LLM generates text, it uses learned patterns and the context supplied to produce a sequence of tokens, which are units of text representation. This can support explanations, reorganization, summarization and reasoning-like tasks. The process does not, by itself, guarantee that every assertion corresponds to an actual observation, an existing publication or a correct calculation. OpenAI explicitly documents that ChatGPT can produce incorrect or misleading answers. Research also examines how incentives to guess rather than acknowledge uncertainty contribute to hallucinations.<sup><a href="#ref1">1</a></sup><sup><a href="#ref26">26</a></sup></p>
@@ -82,6 +92,10 @@ Do not invent references, measurements or patient data.</code></pre>
   </tbody>
 </table>
   <p>Examples of agentic systems include research assistants that coordinate searches, and coding assistants that can inspect, edit and test files. Their capabilities depend on the model, software and permission settings. An agent cannot legitimately claim to have accessed a private spreadsheet without appropriate access. It should stop rather than silently substitute imagined data.</p>
+  <figure class="science-figure" data-id="FIG-2" data-clean-src="${figure2Img}">
+    <img src="${figure2Img}" alt="Two parallel pathways compare a chatbot response to a bounded agent workflow that searches permitted sources, extracts information and produces a reviewable draft." />
+    <figcaption>Figure 2: Conversational assistance and agent-assisted execution can overlap. A conversational answer may be checked against a source; a multi-step workflow also requires checking retrieved records, intermediate results and completed actions.</figcaption>
+  </figure>
   <h2 id="tools-plugins">6. Tools, APIs, connected apps and plugins</h2>
   <p>A <strong>tool</strong> is a capability the application can call, such as searching a database, reading a file or calculating a statistic. An <strong>application programming interface (API)</strong> provides a specified way for software to request data or operations from another service. A <strong>connected app</strong> integrates with an external service and can expose supported information or actions after authorization. A <strong>plugin</strong> is a package of functionality: in current ChatGPT documentation it may include apps, reusable workflow instructions (skills) or other configuration. An installed plugin does not necessarily mean its external account is authorized.<sup><a href="#ref3">3</a></sup><sup><a href="#ref4">4</a></sup><sup><a href="#ref5">5</a></sup></p>
   <p>Suppose a nutrition assistant needs a nutrient-composition value. It may invoke a lookup tool that sends a request to the food-data API. The API returns candidate records, and the assistant presents an interpretation. A researcher still needs to examine the chosen record: is it the correct food, form and measurement basis? A valid API response is not the same thing as a validated nutritional conclusion.</p>
@@ -107,6 +121,10 @@ Do not invent references, measurements or patient data.</code></pre>
   <p>A recipe suggestion may help identify ingredients to investigate. A food-data API can provide a recorded composition value. A scientific search service can locate a publication. An analysis tool can calculate or summarize data. These functions are complementary, but their outputs are not equivalent. A shopping service or recipe plugin is not evidence that a diet improves metabolic health. The distinction between prediction, recommendation and demonstrated benefit from Articles 007 and 008 still applies.</p>
   <h3>7.2 Check what connecting an app allows</h3>
   <p>Before connecting a tool, determine which account and information it can access, whether it can change external records, and how access can be restricted. The ability to retrieve a public paper does not justify giving an assistant permission to edit a laboratory master spreadsheet. Use public or synthetic classroom data wherever possible; do not transmit identifiable dietary, clinical or participant records to an unapproved service.</p>
+  <figure class="science-figure" data-id="FIG-3" data-clean-src="${figure3Img}">
+    <img src="${figure3Img}" alt="AI assistant connected to four external capabilities: literature, documents, food data and calculation, with permission boundaries and independent review." />
+    <figcaption>Figure 3: Connected tools may retrieve literature, read permitted documents, access food-composition records and execute calculations. These operations provide information or capabilities; the suitability of a record, calculation or interpretation must still be checked.</figcaption>
+  </figure>
   <h2 id="failure-types">8. Understanding different types of AI failure</h2>
   <p>It is tempting to describe every AI mistake as a hallucination, but that obscures the mechanism of failure. A hallucination is a generated assertion that is false or unsupported in its context, such as a nonexistent citation. A calculation error, a misinterpreted source and an unauthorized external action may occur for different reasons. Recognizing the type of error helps a researcher choose an appropriate safeguard.</p>
 <table class="science-table" data-id="failure-types-table">
@@ -123,6 +141,10 @@ Do not invent references, measurements or patient data.</code></pre>
   </tbody>
 </table>
   <p>Prompt injection is a security problem in which instructions contained in untrusted input try to alter the system's behavior. Excessive agency refers to granting capabilities or permissions beyond those needed for the task. OWASP identifies these alongside misinformation and other application risks.<sup><a href="#ref24">24</a></sup> The presence of a written warning does not ensure that software will follow it. Technical restrictions and validation matter, especially for tools that can modify data.</p>
+  <figure class="science-figure" data-id="FIG-4" data-clean-src="${figure4Img}">
+    <img src="${figure4Img}" alt="Six cards identify fabrication, context error, calculation or tool error, automation bias, prompt injection and excessive agency, alongside safeguards." />
+    <figcaption>Figure 4: AI failures may arise from inaccurate generated content, misinterpretation, incorrect computation, unsafe permissions or untrusted external instructions. Different failures call for different safeguards; a warning in a prompt alone is not sufficient.</figcaption>
+  </figure>
   <h2 id="documented-failures">9. Documented AI failures: what the evidence actually shows</h2>
   <p>The following six cases are deliberately drawn from different types of evidence: controlled studies, a clinical case report, a court decision, operational incident reporting and a security benchmark. They are not six comparable estimates of a single failure rate. Their purpose is to show the range of problems that can arise when AI output is accepted without appropriate checks.</p>
   <h3>9.1 Fabricated references — Walters and Wilder (2023)</h3>
@@ -160,6 +182,10 @@ Do not invent references, measurements or patient data.</code></pre>
     <tr><td>AgentDojo, 2024</td><td>Security benchmark</td><td>Failures and security vulnerabilities in tested systems.</td><td>Real-world incident frequency.</td></tr>
   </tbody>
 </table>
+  <figure class="science-figure" data-id="FIG-5" data-clean-src="${figure5Img}">
+    <img src="${figure5Img}" alt="Six evidence cards show historical citation fabrication, hypothetical allergy-diet concerns, a clinical case, court sanctions, a reported data deletion and an agent-security benchmark." />
+    <figcaption>Figure 5: Six published evaluations or documented incidents illustrate different failure mechanisms. The evidence types and limitations must be retained: a benchmark or test of hypothetical outputs is not equivalent to observed patient harm or a real operational incident.</figcaption>
+  </figure>
   <h2 id="research-workflow">10. Practical case study: AI-assisted nutrition research</h2>
   <p>Suppose a student is preparing a short literature-based comparison of image-assisted dietary recording and weighed food records. The aim is to understand measurement accuracy, not to prove that a particular AI app is superior. The following workflow is a teaching example, not a completed literature review.</p>
   <h3>10.1 Define the assignment and evidence criteria</h3>
@@ -180,6 +206,10 @@ Stop and report if a required source or permission is unavailable.</code></pre>
   <h3>10.4 Inspect the evidence table and draw a bounded conclusion</h3>
   <p>Review the original methods and results for each row. Record the population and reference measurement alongside the reported result. Do not pool incompatible accuracy measures or compare a classification percentage directly with an error in grams. Note disagreements and missing details. A conclusion should follow from the checked evidence rather than the assistant's confidence.</p>
   <p>For a useful classroom experiment, compare a chatbot-only response with an evidence-retrieval workflow on the same small research question. Count verified references, unsupported claims and missing fields using a predefined rubric. This would evaluate the actual configuration used in the classroom; results from a few prompts would not establish general model performance.</p>
+  <figure class="science-figure" data-id="FIG-6" data-clean-src="${figure6Img}">
+    <img src="${figure6Img}" alt="Five ordered stages show defining a dietary research question, retrieving approved sources, extracting reported information, reviewing original evidence, and preparing a checked draft." />
+    <figcaption>Figure 6: A bounded research workflow may use a chatbot to prepare a question, scientific tools to locate sources and an agent to organize evidence. The student verifies the original publications, extracted data and interpretation before accepting the result.</figcaption>
+  </figure>
   <h2 id="verification">11. Verification practices and human oversight</h2>
   <p>Scientific AI use requires a defined acceptance procedure. The assistant's output is a draft until the relevant evidence is examined. The depth of review should reflect the consequence of an error: explaining a concept, editing a student draft and giving medical advice do not have the same stakes.</p>
   <ol>
