@@ -1,6 +1,52 @@
 // AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 export const ARTICLE_MANIFEST = [
   {
+    "id": "RK-2026-013",
+    "title": "AI in Nutrigenomics and Precision Nutrition: Molecular Foundations, Applications and Future Perspectives",
+    "date": "2026-12-04",
+    "tags": [
+      "#Nutrigenomics",
+      "#Nutrigenetics",
+      "#PrecisionNutrition",
+      "#MultiOmics",
+      "#MachineLearning"
+    ],
+    "excerpt": "Nutrients can regulate gene expression, while genetic variation can influence nutritional responses. This article explains the molecular foundations of nutrigenomics and nutrigenetics, the biological meaning of multi-omics measurements, and how machine learning can integrate molecular and dietary information. Human research examples distinguish biological discovery, predictive value and evidence that using a prediction improves nutrition decisions.",
+    "readTime": "32 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-013.ts"
+  },
+  {
+    "id": "RK-2026-012",
+    "title": "Challenges and Ethical Issues in AI for Food and Nutrition Science: Data Privacy, Bias and Accessibility",
+    "date": "2026-12-04",
+    "tags": [
+      "#DataPrivacy",
+      "#AlgorithmicBias",
+      "#Accessibility",
+      "#AIEthics",
+      "#NutritionResearch"
+    ],
+    "excerpt": "Accurate predictions alone do not establish that a nutrition AI application is responsible or suitable for research. This article explains data privacy, algorithmic bias, cultural representation and accessibility using published dietary-app evaluations, healthcare cases and Indian telecom survey data. It introduces ethical guidance and practical methods for evaluating a nutrition application while protecting participants and reducing avoidable exclusion.",
+    "readTime": "30 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-012.ts"
+  },
+  {
     "id": "RK-2026-011",
     "title": "Making AI Workflows Reliable: Harnesses, Guardrails, Verification and Scientific Governance",
     "date": "2026-12-03",
