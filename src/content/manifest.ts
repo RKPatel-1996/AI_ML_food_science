@@ -1,6 +1,28 @@
 // AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 export const ARTICLE_MANIFEST = [
   {
+    "id": "RK-2026-014",
+    "title": "AI and Machine Learning in Food and Nutrition Science: Student Question Bank",
+    "date": "2026-12-08",
+    "tags": [
+      "#QuestionBank",
+      "#FoodScience",
+      "#MachineLearning",
+      "#Nutrition"
+    ],
+    "excerpt": "An article-wise question bank for students studying AI and machine learning in food and nutrition science. It includes 35 long-answer and 40 short-answer questions with references to the relevant course articles and sections. Questions requiring multiple articles retain all assigned reading references.",
+    "readTime": "12 min",
+    "type": "report",
+    "template": "standard",
+    "author": {
+      "name": "RK Patel",
+      "role": "Microbiologist",
+      "avatar": "https://github.com/RKPatel-1996.png",
+      "affiliation": "Gujarat University"
+    },
+    "modulePath": "./articles/rk-2026-014.ts"
+  },
+  {
     "id": "RK-2026-013",
     "title": "AI in Nutrigenomics and Precision Nutrition: Molecular Foundations, Applications and Future Perspectives",
     "date": "2026-12-04",
